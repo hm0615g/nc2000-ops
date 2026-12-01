@@ -1,0 +1,16 @@
+/*
+!/.gitignore
+!/AGENTS.md
+!/start-gati.sh
+!/start-mazi.sh
+!/start-discord.sh
+!/discord/
+/discord/*
+!/discord/pbs-discord-bot.js
+!/discord/package.json
+!/discord/package-lock.json
+!/docs/
+/docs/*
+!/docs/MIGRATION-STATUS.md
+!/docs/manifest.json
+!/docs/SHA256SUMS
