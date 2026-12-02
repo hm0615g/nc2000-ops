@@ -74,7 +74,7 @@ for opts in [('--all',), ('--push', '--all')]:
     check(g('remote', 'get-url', *opts, 'origin').decode().splitlines() == [url], 'ORIGIN_MISMATCH')
 check(api('user').get('login','').lower() == owner.lower(), 'WRONG_GITHUB_ACCOUNT')
 repo = api(endpoint)
-check(repo.get('full_name','').lower() == (owner + '/nc2000-logs').lower() and repo.get('private') is True, 'REMOTE_NOT_PRIVATE')
+check(repo.get('full_name','').lower() == (owner + '/nc2000-logs').lower() and repo.get('private') is False, 'REMOTE_NOT_PUBLIC')
 head = g('rev-parse', 'HEAD').strip().decode()
 remote = g('ls-remote', '--refs', 'origin').decode().splitlines()
 check(len(remote) == 1 and remote[0].endswith('\trefs/heads/main'), 'UNEXPECTED_REMOTE_REFS')
@@ -183,7 +183,7 @@ if git('diff','--cached','--quiet').returncode == 1:
 check(git('diff','--cached','--quiet').returncode == 0,'INDEX_NOT_CLEAN')
 head = g('rev-parse','HEAD').strip().decode()
 repo = api(endpoint)
-check(repo.get('full_name','').lower() == (owner + '/nc2000-logs').lower() and repo.get('private') is True,'REMOTE_NOT_PRIVATE')
+check(repo.get('full_name','').lower() == (owner + '/nc2000-logs').lower() and repo.get('private') is False, 'REMOTE_NOT_PUBLIC')
 for opts in [('--all',), ('--push', '--all')]:
     check(g('remote', 'get-url', *opts, 'origin').decode().splitlines() == [url], 'ORIGIN_MISMATCH')
 g('push','--no-follow-tags','--recurse-submodules=no','origin','HEAD:refs/heads/main')

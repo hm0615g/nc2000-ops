@@ -18,10 +18,11 @@ and docs/MIGRATION-STATUS.md before changes.
 - Do not run a real-credential Discord dry-run challenge: adapter can log argv.
 - No unauthorized backups or overwrites. Use private temporary files within
   this root or /tmp, with cleanup. No old pbs-work restriction here.
-- Two separate private Git repositories, both main: nc2000-ops for operator
+- Two separate public Git repositories, both main: nc2000-ops for operator
   code and nc2000-logs for native logs. The logs/ repository is independent.
 - Verify the configured origin for each repository before pushing. The log
-  publisher compares origin with its approved local Git setting.
+  publisher compares origin with its approved local Git setting and requires
+  public visibility. All published content is world-readable, including history.
 - Do not use git add -A or git add . in either repository. Stage only approved
   files. Never track logs/ as an ops submodule or gitlink. Keep private/, bin/,
   teams-nc2000/, node_modules/, upstream reference docs, and legacy raw logs

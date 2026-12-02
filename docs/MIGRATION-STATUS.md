@@ -31,3 +31,16 @@
   PS log-sharing prerequisite waived because the local PS is operator-only.
 - Manual push-logs.sh installed; completed-match and known-secret checks
   tested offline. New anomaly text requires manual review. No cron setup.
+
+## PS live-test and publication update
+
+- PS completed four live matches: gati 3, mazi 1; 145 decision logs.
+  Provenance matched all 149 PS records. All four zero-iteration decisions
+  were forced switches with exactly one legal request input and matching
+  forced/submitted choices. Native search and log publication verified.
+- Log main verified at 0401b7115881d7ddf7d46f9d37885b6a6804f1d7.
+- Both repositories approved for public visibility by the operator after
+  the history audit reported no flags. Public visibility is an operator
+  decision, not an upstream requirement. Runtime publication checks must
+  require the approved public log repository. Verify actual visibility
+  after the transition. No private config, salt, or raw legacy logs.
