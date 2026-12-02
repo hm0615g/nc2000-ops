@@ -44,3 +44,18 @@
   decision, not an upstream requirement. Runtime publication checks must
   require the approved public log repository. Verify actual visibility
   after the transition. No private config, salt, or raw legacy logs.
+
+## Native release update
+
+- New release: bot-policy-v7, engine 296ecf5f6b1460704a58079b46149e4c6e958152.
+- Binary SHA256: b22a0feb68f39469966c68b2cc704b1a16a831b5a3962229ad6aa7d23df93c18.
+- Operator preflight PASS: release checksums, ELF, GLIBC_2.34 on 2.36,
+  policy-v7 / castle-policy-v7, self-test 4096 iterations at 50223/s,
+  Castle preview 64 iterations, upstream Discord offline tests 4/4.
+- PS startup probes PASS: adaptive 243000 / preview 720000; mazi pool 260.
+- Includes upstream forced-switch active-slot fix and Castle observation,
+  HTTP recovery, Discord process lifecycle, and Showdown TXT import fixes.
+- Discord role-mention support is still absent from this release.
+- Installed-file version, checksums, and self-test verified before commit.
+- Production restart and live regression of this release: PENDING.
+- Existing teams, secrets, logs, old fork, and local PS server preserved.

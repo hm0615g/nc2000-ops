@@ -1,9 +1,9 @@
 {
   "schema": "nc2000-bot-release-v1",
   "binary": "nc2000-bot",
-  "size_bytes": 19667416,
-  "sha256": "f31976cdfe1d71e35a2cbf15a6da5cc4e18a2c7bb235b7d5fcce120ebcbfa0d7",
-  "engine_git_sha": "4a54e99043e0ce98825f8bc3046a7065027cb973",
+  "size_bytes": 19783000,
+  "sha256": "b22a0feb68f39469966c68b2cc704b1a16a831b5a3962229ad6aa7d23df93c18",
+  "engine_git_sha": "296ecf5f6b1460704a58079b46149e4c6e958152",
   "target": "x86_64-unknown-linux-gnu",
   "target_cpu": "haswell",
   "elf_class": "ELF64",
