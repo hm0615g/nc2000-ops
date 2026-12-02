@@ -13,3 +13,21 @@
   and three launch scripts verified. No production connection made by stage 2.
 - Old fork untouched. Log remote not configured by migration. No log push.
 - Production cutover, live battles, full parity, log privacy review: PENDING.
+
+## Post-cutover Git and live-test status
+
+- Three native-based bots started successfully as reported by the operator.
+- Castle live match completed: 2026-12-01T21-19-20-611Z-K-g1; 48 decisions.
+  Forced-switch PositionSpec defect reported upstream; fix pending.
+- Log repository: private nc2000-logs, main, initial verified push
+  32850093e15a858ff2be08ed4a5524d6922df52b. Upstream invitation sent or granted;
+  acceptance not independently verified.
+- Ops repository: private nc2000-ops, main, initial verified push
+  b7c937074aeb8472eec9256aee24ef5ebd5e2055.
+- Both upstream reference documents remain local-only due to a matching
+  pbsPass value; private config, salt, binary and legacy raw logs stay local.
+- Discord role-mention fix requested upstream; operator confirmed delivery.
+- PS live tests optional at operator request, not performed or certified.
+  PS log-sharing prerequisite waived because the local PS is operator-only.
+- Manual push-logs.sh installed; completed-match and known-secret checks
+  tested offline. New anomaly text requires manual review. No cron setup.
